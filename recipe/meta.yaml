@@ -3,7 +3,7 @@
 
 package:
   name: r-ggcorset
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c9450dd68067c00b6246fdd631296961a4c4ea186dd9d3d61c54af5e42b65cef
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
